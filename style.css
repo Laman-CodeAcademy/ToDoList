@@ -1,0 +1,55 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+body{
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.todo-container{
+    background-color: aliceblue;
+    padding: 24px;
+    width: 400px;
+    border-radius: 16px;
+    margin-top: 300px;
+}
+
+#list{
+    margin-top: 50px;
+}
+#input-container{
+    display: flex;
+    justify-content: space-between;
+
+}
+#input-container input{
+    border: 1px solid blue;
+    width: 100%;
+    padding: 8px 12px;
+     border-radius: 8px;
+}
+
+#input-container button{
+    padding: 8px 12px;
+    background-color: rgb(78, 78, 156);
+    border: none;
+    border-radius: 8px;
+    color: aliceblue;
+    margin-left: 12px;
+}
+
+#list-item{
+    background-color: rgb(154, 154, 192);
+     padding: 8px 12px;
+     border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     color: rgb(8, 34, 56);
+     margin-bottom: 8px;
+}
+#list-item button{
+    width: 30px;
+}
